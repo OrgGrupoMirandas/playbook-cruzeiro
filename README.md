@@ -60,3 +60,5 @@ Programa de incentivo anual do Grupo Mirandas.
 
 > Duvidas sobre pontuacao: falar com Anthony ou Carla.
 > Duvidas sobre comissao/bonus financeiro: consultar o playbook do seu setor.
+
+- [Fechamento comercial de 2026](12-fechamento-comercial-2026.md)

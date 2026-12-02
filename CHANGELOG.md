@@ -320,3 +320,8 @@ maio) mas nunca foi escrita como formula geral — logo nao servia para contrata
 - Valor LIQUIDO como base de calculo dos closers
 - Bonus IA: teto 30 pts/mes (Neriton: 5 pts)
 - Inicio setores nao-comerciais: Mai/2026 com pontos 1.5x
+
+
+## 02/12/2026
+
+- Definidos os critérios de embarque de dezembro para Vendas na [regra do fechamento comercial](12-fechamento-comercial-2026.md).

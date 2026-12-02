@@ -1,3 +1,5 @@
+> **Fechamento de 2026.** A [regra comercial de dezembro](12-fechamento-comercial-2026.md) define as quatro metas de embarque e o corte de integração de novembro.
+
 # Entrada Proporcional — quem chega no meio do ano
 
 Quem entra no time depois de janeiro corre menos meses. Sem correcao, essa pessoa

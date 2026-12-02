@@ -1,3 +1,5 @@
+> **Fechamento de 2026.** A [regra comercial de dezembro](12-fechamento-comercial-2026.md) define as quatro metas de embarque e o corte de integração de novembro.
+
 # Embarque, Cabines e Acompanhante — as tres camadas
 
 Aprovado em 31/07/2026. Reestrutura **como o premio funciona** (nao como se pontua — as reguas
