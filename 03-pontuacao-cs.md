@@ -87,3 +87,7 @@ Closer depende do CS reter — inadimplencia alta reduz o valor liquido e a pont
 ---
 
 > Para detalhes sobre bonus financeiro mensal, consultar o playbook-cs.
+
+## Fechamento de 2026
+
+Novembro fechou com 11,86% de inadimplência madura. Com outubro em 4,69%, a conformidade rende 75 pontos se dezembro tiver inadimplência de até 1,45% e a conformidade do mês for de pelo menos 95%. Venda de dezembro fica sem pontos pela régua padrão, pois a média trimestral supera 3%. O bônus de IA exige evidência do próprio mês, até o dia 28. A [condição individual de embarque da Kamila](12-fechamento-comercial-2026.md#condição-individual-de-embarque-da-kamila) preserva os pontos apurados.
