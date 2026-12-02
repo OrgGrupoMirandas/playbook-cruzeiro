@@ -17,11 +17,11 @@
 > **REESTRUTURADO EM 31/07/2026** — ver `10-embarque-cabines-acompanhante.md` (as tres camadas).
 
 ### Camada 1 — Embarque: piso de trabalho feito
-Contrato ativo + sem penalidade grave + **1.000 pontos no placar** (piso unico — o multiplicador
+Contrato ativo + sem penalidade grave + **1.000 pontos no placar**, observadas as metas comerciais de dezembro e a integração de outubro (piso — o multiplicador
 de entrada ja torna proporcional). Toda regua alcanca 1.000 fazendo o proprio trabalho.
 
 ### Camada 2 — Cabine: conquista individual
-Suite 2.000 · Premium 1.500 · Vista Mar 1.000 · Interna abaixo. Suite exige supermeta sustentada.
+Suíte 2.000 · Premium 1.500 · Vista Mar 1.000 · Interna por integração. Suite exige supermeta sustentada.
 
 ### Camada 3 — Acompanhante: conquista coletiva
 **370 familias E R$200M** no ano = acompanhante para todos. Gatilhos maiores destravam mais (`10`).
@@ -38,7 +38,7 @@ Suite 2.000 · Premium 1.500 · Vista Mar 1.000 · Interna abaixo. Suite exige s
 | 2.000+ pts | Suite | 04 |
 | 1.500 – 1.999 pts | Premium | 03 |
 | 1.000 – 1.499 pts | Vista Mar | 02 |
-| abaixo de 1.000 | Interna | 01 |
+| Embarque por integração em outubro | Interna | 01 |
 
 > Embarque = piso de 1.000 (Camada 1, `10`). Faixas vigentes desde o relancamento de 03/08/2026;
 > antes: Suite 1.000 / Premium 700 / Vista 400 / Interna 200.

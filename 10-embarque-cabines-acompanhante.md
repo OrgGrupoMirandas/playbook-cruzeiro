@@ -15,7 +15,7 @@ de pontuacao dos capitulos 02-07 seguem valendo). Vigencia: **relancamento de 03
 Embarca quem fechar o ano com:
 
 1. Contrato de prestacao de servicos **ativo** ate 31/12/2026 e **sem penalidade grave**; E
-2. **1.000 pontos no placar** — piso unico para todos. O multiplicador de entrada (`08`) ja
+2. **1.000 pontos no placar** — piso geral, com metas comerciais e integração descritas no capítulo 12. O multiplicador de entrada (`08`) ja
    esta embutido nos pontos, entao o piso e proporcional por construcao: quem entra em setembro
    ganha ×3 por mes e alcanca os mesmos 1.000 fazendo o proprio trabalho.
 
@@ -27,7 +27,7 @@ com "Medio" consistente + bonus IA passa (~1.060).
 **Salvaguardas (clausulas do regulamento):**
 - **Dado faltante resolve a favor do participante** — ninguem fica em terra porque a margem ou
   a classificacao nao foram lancadas. Sem dado lancado, o item conta como cumprido no piso.
-- Quem entra de **outubro em diante**: embarque de integracao (cabine Interna), fora da corrida.
+- Entradas em **outubro**: integração conforme o capítulo 12. Entradas a partir de novembro ficam fora desta edição.
 - Comunicacao individual e mensal de quanto falta — o piso nunca pode ser surpresa de dezembro.
 
 ## Camada 2 — CABINE: conquista individual
@@ -39,7 +39,7 @@ Faixas novas (antes: Suite em 1.000):
 | **2.000+** | Suite | 04 |
 | 1.500 – 1.999 | Premium | 03 |
 | 1.000 – 1.499 | Vista Mar | 02 |
-| abaixo de 1.000 | Interna | 01 |
+| Embarque por integração em outubro | Interna | 01 |
 
 **Por que subiu:** com o corte em 1.000, cinco pessoas chegavam a Suite **sem mudar nada** e
 oito chegavam batendo a meta — a cabine de cima nao significava nada. Com 2.000, a Suite exige
@@ -48,7 +48,7 @@ supermeta consistente ela aparece. E como todos ja embarcam, subir o corte nao e
 so devolve significado.
 
 > O minimo de 200 pts do antigo "caminho coletivo" morre junto: embarque agora e a Camada 1.
-> Quem terminar abaixo de 1.000 vai — de cabine Interna, com o placar publico dizendo por que.
+> Cabine Interna é a modalidade de integração. O fechamento comercial segue o capítulo 12.
 
 ## Camada 3 — ACOMPANHANTE: conquista coletiva
 

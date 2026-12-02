@@ -29,7 +29,8 @@ exatamente como o ×1,5 ja funciona hoje para CS, Growth e COO.
 | Julho | 6 | **2,00** | 1.000 |
 | Agosto | 5 | **2,40** | 833 |
 | Setembro | 4 | **3,00** *(teto)* | 667 |
-| Out–Dez | <= 3 | — | nao corre por cabine no ano (embarca pela Camada 1) |
+| Outubro | 3 | — | integração em cabine Interna, conforme o capítulo 12 |
+| Nov–Dez | até 2 | — | fora do embarque de 2026 |
 
 > A linha de **maio = ×1,50** e a mesma regra que ja vale hoje para CS, Growth e COO.
 > Nada muda para quem ja esta na corrida.
@@ -43,7 +44,7 @@ Nenhum multiplicador passa de 3,0. Sem essa trava, quem entra em dezembro teria 
 poderia passar na frente de quem carregou o ano inteiro com um unico mes bom.
 
 ### 2. Piso de 4 meses
-Entrou de **outubro em diante**: nao corre por cabine individual naquele ano.
+Entrou em **outubro**: integração em cabine Interna, conforme o capítulo 12. Entradas a partir de novembro ficam fora desta edição.
 
 - **Embarca como integracao** (Camada 1 do `10`), em cabine Interna — fora da corrida do ano
 - Se o gatilho coletivo disparar, leva acompanhante como todo mundo
@@ -60,7 +61,7 @@ Entrou de **outubro em diante**: nao corre por cabine individual naquele ano.
 O piso de embarque (`10`, Camada 1) e **1.000 pontos no placar, igual para todos** — nao precisa
 de tabela por mes de entrada porque o multiplicador deste capitulo ja esta embutido nos pontos:
 quem entra em setembro ganha ×3 por mes e alcanca os mesmos 1.000 fazendo o proprio trabalho.
-Quem entra de outubro em diante (multiplicador 0) embarca como integracao, fora da corrida.
+Integração em outubro segue o capítulo 12. Entradas a partir de novembro ficam fora desta edição.
 
 ## Nota historica — corte coletivo (extinto em 31/07/2026)
 
