@@ -85,3 +85,12 @@ destravados pela trava do time:
 | Julho | ~R$12,9M | destravada | aguardando classificacao do Adrian |
 
 Sem lancamento, os dois meses fecham em zero e o Mateus fica congelado nos 210 pts.
+
+## Condição especial para dezembro de 2026
+
+A condição especial de Mateus Fuentes vale de 02/12 a 31/12/2026. Ele atinge o piso de embarque por um destes caminhos:
+
+- **Ligações:** pelo menos 50 ligações registradas para telefones distintos por dia trabalhado, com resultado anotado no discador ou no SistemaGM. Repetições para o mesmo telefone no dia contam uma vez.
+- **Reuniões:** pelo menos 5 reuniões qualificadas por semana completa de trabalho no período, com horário confirmado pelo lead, perfil básico registrado e repasse ao vendedor.
+
+O Adrian valida os registros no fechamento. Cumprido um dos caminhos, o crédito especial é lançado uma única vez, apenas no valor necessário para completar 1.000 pontos após os lançamentos ordinários comprovados. Com os 210 pontos atuais, a diferença é de 790 pontos. O crédito especial independe da trava mensal de R$ 12 milhões do time, que continua valendo para a pontuação ordinária do assistente. O histórico é preservado e as demais condições do regulamento permanecem aplicáveis.

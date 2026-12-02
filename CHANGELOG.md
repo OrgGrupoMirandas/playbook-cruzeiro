@@ -325,3 +325,5 @@ maio) mas nunca foi escrita como formula geral — logo nao servia para contrata
 ## 02/12/2026
 
 - Definidos os critérios de embarque de dezembro para Vendas na [regra do fechamento comercial](12-fechamento-comercial-2026.md).
+
+- Registrada a [condição de dezembro do Mateus](07-pontuacao-assistente.md#condição-especial-para-dezembro-de-2026) com validação do Adrian e complemento até 1.000 pontos.
