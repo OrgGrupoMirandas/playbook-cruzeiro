@@ -109,3 +109,7 @@ Junho e julho **nao sao recalculados** — mudanca de regua nao reescreve mes ja
 ---
 
 > Para detalhes sobre remuneracao, consultar o playbook-coo.
+
+### Condição individual de embarque do Edwards
+
+Edwards Miranda tem como meta individual de dezembro realizar pelo menos 102 reuniões até 18/12/2026, inclusive. Após a validação do resultado no fechamento, o crédito especial cobre apenas a diferença necessária para atingir o piso de 1.000 pontos de embarque, após a apuração dos pontos ordinários.

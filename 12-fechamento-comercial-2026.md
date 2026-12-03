@@ -27,3 +27,7 @@ A condição especial de Mateus Fuentes vale de 02/12 a 31/12/2026. Ele atinge o
 - **Reuniões:** pelo menos 5 reuniões qualificadas por semana completa de trabalho no período, com horário confirmado pelo lead, perfil básico registrado e repasse ao vendedor.
 
 O Adrian valida os registros no fechamento. Cumprido um dos caminhos, o crédito especial é lançado uma única vez, apenas no valor necessário para completar 1.000 pontos após os lançamentos ordinários comprovados. Na reta final, o placar exibe Mateus com 790 pontos de progresso e 210 até o piso. O histórico registrado de 210 pontos permanece na apuração. A diferença visível de 210 é liberada ao cumprir a meta e o lançamento no fechamento considera apenas o necessário para atingir 1.000 após os pontos ordinários comprovados. O crédito especial independe da trava mensal de R$ 12 milhões do time, que continua valendo para a pontuação ordinária do assistente. O histórico é preservado e as demais condições do regulamento permanecem aplicáveis.
+
+### Condição individual de embarque do Edwards
+
+Edwards Miranda tem como meta individual de dezembro realizar pelo menos 102 reuniões até 18/12/2026, inclusive. Após a validação do resultado no fechamento, o crédito especial cobre apenas a diferença necessária para atingir o piso de 1.000 pontos de embarque, após a apuração dos pontos ordinários.

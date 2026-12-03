@@ -4,6 +4,12 @@ Historico de mudancas de regra. Toda alteracao registrada aqui com data e motivo
 
 ---
 
+## 03/12/2026 — Meta individual de embarque do Edwards
+
+Edwards Miranda tem como meta individual de dezembro realizar pelo menos 102 reuniões até 18/12/2026, inclusive. Após a validação do resultado no fechamento, o crédito especial cobre apenas a diferença necessária para atingir o piso de 1.000 pontos de embarque, após a apuração dos pontos ordinários.
+
+---
+
 ## 25/09/2026 — Cadastro de Pedro e Kelly sincronizado com a regra vigente
 
 Pedro Pasin saiu durante a corrida e nao aparece mais no placar; snapshots de jul–ago
