@@ -17,7 +17,7 @@ Entradas em novembro ou depois ficam fora do embarque desta edição. A integra�
 
 ### Condição individual de embarque da Kamila
 
-Para Kamila, o piso de embarque pode ser liberado com conformidade de dezembro acima de 95% ou com R$ 10 milhões em crédito próprio alocado no quarto trimestre de 2026. O fechamento oficial comprova o atingimento. É uma condição individual de embarque e não altera os pontos históricos nem a régua de Sara e Andréa.
+Para Kamila, o piso de embarque pode ser liberado com conformidade de dezembro acima de 95% ou com R$ 10 milhões em crédito alocado pelo setor de CS no quarto trimestre de 2026. O fechamento oficial comprova o atingimento. É uma condição individual de embarque e não altera os pontos históricos nem a régua de Sara e Andréa.
 
 ### Condição individual de embarque do Mateus Fuentes
 
